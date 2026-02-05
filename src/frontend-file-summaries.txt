@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component managing section flow (intro, transition, questions, story, final) with background music and floating hearts.",
+  "frontend/src/components/IntroSection.tsx": "Welcome section with animated poetry lines, teddy character, Valentine question, and interactive Yes/No buttons with confetti effect.",
+  "frontend/src/components/TransitionSection.tsx": "Brief transition screen shown after \"Yes\" is clicked, displaying encouraging message before questions begin.",
+  "frontend/src/components/QuestionFlow.tsx": "Interactive question flow component displaying 10 romantic questions one at a time with text/choice inputs and floating emoji reactions.",
+  "frontend/src/components/StorytellingSection.tsx": "Storytelling section with 4 segments featuring poetry about college story, admiration, promises, and support with animated character illustrations.",
+  "frontend/src/components/FinalMessage.tsx": "Final closing message with heartfelt promises, hugging characters, sparkles, and tagline with footer attribution.",
+  "frontend/src/components/FloatingHearts.tsx": "Background decoration component rendering floating animated hearts across the screen.",
+  "frontend/src/components/BackgroundMusic.tsx": "Background music player component with YouTube embed for \"Tere Hawale\" and mute/unmute control button.",
+  "frontend/src/index.css": "Global styles with romantic OKLCH color palette defined as CSS variables, custom keyframe animations (fade, float, confetti, heartbeat), and body background gradient using inline CSS.",
+  "frontend/src/hooks/useQueries.ts": "Empty file as application is frontend-only with no backend queries required.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with romantic color palette mapped to CSS variables, custom shadow-romantic utility, and standard theme extensions for the Valentine's website."
+}
